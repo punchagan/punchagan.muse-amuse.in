@@ -1743,7 +1743,7 @@ I've now added some back-up for the DB, since I intend to use Elfeed regularly.
   ;; Save and backup when new entries are added
   (add-hook 'elfeed-db-update-hook #'pc/elfeed-db-save-soon)
 #+end_src
-* Safari and invalid HTTP/2 headers :blag:emacs:ocaml:web:
+* Safari and invalid HTTP/2 headers :blag:emacs:ocaml:web:elfeed-offline:elfeed:
 :PROPERTIES:
 :EXPORT_FILE_NAME: safari-and-invalid-http-2-headers
 :EXPORT_DATE: [2026-01-16 Fri 16:02]
@@ -1778,7 +1778,7 @@ the following error:
 This was causing issues for [[https://github.com/Feyorsh][@Feyorsh]] who was trying out elfeed-offline with
 Safari. Thanks for taking the time to debug the problem and for suggesting a
 fix!
-* An offline-friendly Elfeed web UI :emacs:blag:elfeed:ocaml:@best:project:
+* An offline-friendly Elfeed web UI :emacs:blag:elfeed:ocaml:@best:project:elfeed-offline:
 :PROPERTIES:
 :EXPORT_FILE_NAME: offline-friendly-elfeed-web-ui
 :EXPORT_DATE: [2026-01-02 Fri 16:43]
@@ -1826,6 +1826,9 @@ considered improving the web UI of Elfeed itself but it doesn't seem to be
 [[https://github.com/skeeto/elfeed/pulls][actively maintained]] in the last couple of years. Creating a separate project
 would also give me more freedom to experiment.
 ** How does it work?
+
+*UPDATE [2026-12-09 Wed]*: The Dream based webserver has now been removed in favor
+of the Elfeed web server serving the web assets. See the latest [[https://github.com/punchagan/elfeed-offline/blob/main/README.org][README]].
 
 Elfeed offline comes with a tiny [[https://camlworks.github.io/dream/][Dream]] based webserver that acts as a proxy in
 front of the Emacs Elfeed webserver for the API requests. The Dream web server

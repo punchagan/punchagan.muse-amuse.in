@@ -2,7 +2,7 @@
 title: "An offline-friendly Elfeed web UI"
 description: "My service worker based offline web UI for Elfeed"
 date: 2026-01-07T02:31:00+05:30
-tags: ["emacs", "blag", "elfeed", "ocaml"]
+tags: ["emacs", "blag", "elfeed", "ocaml", "project", "elfeed-offline"]
 categories: ["best"]
 draft: false
 ---
@@ -56,6 +56,9 @@ would also give me more freedom to experiment.
 
 
 ## How does it work? {#how-does-it-work}
+
+**UPDATE <span class="timestamp-wrapper"><span class="timestamp">[2026-12-09 Wed]</span></span>**: The Dream based webserver has now been removed in favor
+of the Elfeed web server serving the web assets. See the latest [README](https://github.com/punchagan/elfeed-offline/blob/main/README.org).
 
 Elfeed offline comes with a tiny [Dream](https://camlworks.github.io/dream/) based webserver that acts as a proxy in
 front of the Emacs Elfeed webserver for the API requests. The Dream web server
