@@ -194,7 +194,10 @@ def build_digest(dry_run: bool) -> dict | None:
     # .Plain, which would strip the href and keep only the anchor text.
     converter = html2text.HTML2Text()
     converter.body_width = 0  # don't hard-wrap - let email clients do it
-    digest["text"] = converter.handle(digest["html"])
+    # Without the hidden preview text (see newsletter-body.html), which
+    # html2text would otherwise put at the top of the plain-text version.
+    visible = re.sub(r"<div data-preheader[^>]*>.*?</div>", "", digest["html"], flags=re.S)
+    digest["text"] = converter.handle(visible)
 
     if dry_run:
         preview = REPO_ROOT / "public" / "newsletter-preview.html"
