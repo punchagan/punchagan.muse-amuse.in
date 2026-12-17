@@ -34,7 +34,7 @@
 :CREATED:  [2026-12-14 Mon 20:34]
 :EXPORT_DESCRIPTION: 
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/needles-inventory-wardrobe.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Rainy, cold week in the mountains
 We had a couple of cold, cloudy, rainy days this week. It cleared up towards
@@ -124,7 +124,7 @@ and Pistol squats.
 :CREATED:  [2026-12-08 Tue 22:49]
 :EXPORT_DESCRIPTION: 
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/the-peaks-hidden-away-by-clouds.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Another week in the mountains
 
@@ -204,7 +204,7 @@ that has some impact on what I'm able to do.
 :CREATED:  [2026-12-01 Tue 10:24]
 :EXPORT_DESCRIPTION: 
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/trishul-sunset.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** More quiet in the mountains
 
@@ -314,7 +314,7 @@ the thing they'd happily skip or hand over to someone else if they could...
 :EXPORT_DATE: [2026-11-24 Tue 11:43]
 :CREATED:  [2026-11-24 Tue 11:43]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/peaks-w47.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** More time in the hills
 
@@ -389,7 +389,7 @@ and get this, instead, as 9 said.
 :EXPORT_DATE: [2026-11-18 Wed 12:34]
 :CREATED:  [2026-11-18 Wed 12:34]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/sunset-trees.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 
 I couldn't make/keep notes this week since we were traveling to get out of
@@ -448,7 +448,7 @@ running around count as a workout?
 :EXPORT_DATE: [2026-11-10 Tue 12:35]
 :CREATED:  [2026-11-10 Tue 12:35]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/salted-caramel.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Diwali Chocolates
 
@@ -485,7 +485,7 @@ week meant lots of bad eating and bad air, noise, etc.
 :EXPORT_DATE: [2026-11-03 Tue 18:17]
 :CREATED:  [2026-11-03 Tue 18:17]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/sky-plane-winter.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Delhi and AQI
 
@@ -542,7 +542,7 @@ relief that I can now move onto other bits of work.
 :EXPORT_DATE: [2026-10-28 Wed 23:14]
 :CREATED:  [2026-10-28 Wed 23:14]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/sid-art.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Sid's art and more
 
@@ -583,7 +583,7 @@ Deadlift form that I'll need to work on. Again, no sport this week too. :(
 :EXPORT_DATE: [2026-10-22 Thu 18:11]
 :CREATED:  [2026-10-22 Thu 18:11]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/art-gallery-hyd.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** The art gallery
 
@@ -676,7 +676,7 @@ Badminton, but it was not to be.
 :EXPORT_DATE: [2026-10-14 Wed 14:44]
 :CREATED:  [2026-10-14 Wed 14:44]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/framed-art.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Art gallery and Orange and Olive pop-up :weekly:art:hyderabad:family:friends:
 
@@ -726,7 +726,7 @@ turned up a notch from the June/July protests, looks like.
 :EXPORT_DATE: [2026-10-05 Mon 20:35]
 :CREATED:  [2026-10-05 Mon 20:35]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/yukata-willow.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 
 A quick short weekly, this time.
@@ -782,7 +782,7 @@ this week. Uphill barefoot runs on the treadmill are a new entry into the plan.
 :EXPORT_DATE: [2026-09-29 Tue 19:45]
 :CREATED:  [2026-09-29 Tue 19:45]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/double-rainbow.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Open Source, Communities and LLMs
 
@@ -876,7 +876,7 @@ the taste of french fries and got really mad once their supply stopped. xD
 :EXPORT_DATE: [2026-09-23 Wed 13:40]
 :CREATED:  [2026-09-23 Wed 13:40]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/brics-sunset.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 
 [[file:~/Pictures/blog/brics-sunset.jpg]]
@@ -967,7 +967,7 @@ Ringo, Ash and the kids left on Monday. I shared a picture from the airport in
 :EXPORT_DATE: [2026-09-15 Tue 22:42]
 :CREATED:  [2026-09-15 Tue 22:42]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/until-next-time.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** More time with A & L
 
@@ -1023,7 +1023,7 @@ ignore these kinds of emails for the future.
 :EXPORT_DATE: [2026-09-07 Mon 22:18]
 :CREATED:  [2026-09-07 Mon 22:18]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/caoo-l-a.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** AI things this week :weekly:llm:software_development:design:
 
@@ -1069,7 +1069,7 @@ all the kids gave it a thumbs-up.
 :EXPORT_DATE: [2026-08-31 Mon 19:07]
 :CREATED:  [2026-08-31 Mon 19:07]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/gym-cat-friday.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Back in Delhi :weekly:family:kids:
 We returned to Delhi, and had a chance to meet Sid & Shreya over the weekend.
@@ -1120,7 +1120,7 @@ looking letters in Kannada.
 :EXPORT_DATE: [2026-08-24 Mon 11:58]
 :CREATED:  [2026-08-24 Mon 11:58]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/gym-cat.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 
 [[file:~/Pictures/blog/gym-cat.jpg]]
@@ -1218,7 +1218,7 @@ share it with anyone in and around Mysore!
 :EXPORT_DATE: [2026-08-17 Mon 13:41]
 :CREATED:  [2026-08-17 Mon 13:41]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: 
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Lots of Blue Tokai coffee :weekly:coffee:family:
 
@@ -1266,7 +1266,7 @@ ages, with a tennis-cricket ball on the street. Also played a lot of good-old
 :EXPORT_DATE: [2026-08-10 Mon 11:52]
 :CREATED:  [2026-08-10 Mon 11:52]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: 
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Voice input for capture :weekly:org_mode:hack:
 
@@ -1324,7 +1324,7 @@ something I will continue to do.
 :EXPORT_DATE: [2026-08-04 Tue 00:12]
 :CREATED:  [2026-08-04 Tue 00:12]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: :images '("ox-hugo/pouch.jpg")
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Down with Flu
 I was down with the flu from Thursday. I suspect I may have caught something in
@@ -1373,7 +1373,7 @@ friends' circle. If you'd like one, you can get it from [[https://no-rush-art.ne
 :EXPORT_DATE: [2026-07-27 Mon 12:07]
 :CREATED:  [2026-07-27 Mon 12:07]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: 
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** Protests against the education minister :weekly:protest:india:education:
 
@@ -1502,7 +1502,7 @@ containing posts from this blog, you can sign up [[https://punchagan.muse-amuse.
 :EXPORT_FILE_NAME: weekly-29-2026
 :EXPORT_DATE: [2026-07-20 Mon 17:35]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: 
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 ** SQLite: use GLOB instead of LIKE to hit the PK index :sql:sqlite:ocaml:perf:weekly:
 
@@ -1565,7 +1565,7 @@ characters also picked it up this time around!
 :EXPORT_FILE_NAME: weekly-28-2026
 :EXPORT_DATE: [2026-07-15 Wed 11:29]
 :EXPORT_HUGO_CUSTOM_FRONT_MATTER: 
-:EXPORT_OPTIONS: H:0 tags:nil
+:EXPORT_OPTIONS: tags:nil
 :END:
 I've decided to start posting weeklies inspired by some folks from the [[https://ocaml.org/ocaml-planet][OCaml]]
 and the [[https://blr.indiewebclub.org/][Bangalore Indie Web]] communities.
