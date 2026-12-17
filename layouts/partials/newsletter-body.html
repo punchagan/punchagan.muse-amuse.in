@@ -69,6 +69,13 @@
          heading style instead of reading as a caption. */ -}}
   {{- $content = replaceRE `<figcaption>` `<figcaption style="text-align: center; margin-top: 0.5em;">` $content -}}
   {{- $content = replaceRE `<h4>` `<h4 style="font-size: 0.9em; font-weight: 400; color: #777; margin: 0;">` $content -}}
+  {{- /* Section headings and links as on the site (styles.css): the
+         theme's brown (--main-color), headings in the heading font at
+         1.2rem, instead of the client's default black headings and blue
+         links. */ -}}
+  {{- $content = replaceRE `<h2` `<h2 style="font-family: Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 600; color: #8C6056; margin: 32px 0 8px;"` $content -}}
+  {{- $content = replaceRE `<h3` `<h3 style="font-family: Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 600; color: #8C6056; margin: 28px 0 6px;"` $content -}}
+  {{- $content = replaceRE `<a href=` `<a style="color: #8C6056;" href=` $content -}}
   {{ $content | safeHTML }}
   {{- end }}
 
