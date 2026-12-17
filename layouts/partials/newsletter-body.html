@@ -52,6 +52,17 @@
          light value since there's no dark-mode concept in an inbox, and
          this partial only inlines styles (see comment up top). */ -}}
   {{- $content = replaceRE `<img` `<img width="100%" style="border: 1px solid #ddd; border-radius: 4px;"` $content -}}
+  {{- /* Cap each photo's width by its shape (--ar, from the figure
+         shortcode), so none is taller than 400px: portrait photos narrow
+         and centre, landscape ones stay full width. A max-width in px, not
+         a smaller percentage, so phones still show them as wide as the
+         screen allows; width stays 100% for the Gmail fix above. Clients
+         that ignore max-width show them full width, as before. */ -}}
+  {{- range findRESubmatch `<figure style="--ar: ([0-9.]+)">(?s:(.*?))<img width="100%" style="` $content -}}
+    {{- $max := int (math.Round (mul (float (index . 1)) 400)) -}}
+    {{- $new := printf `<figure style="text-align: center; margin: 24px 0;">%s<img width="100%%" style="max-width: %dpx; ` (index . 2) $max -}}
+    {{- $content = replace $content (index . 0) $new -}}
+  {{- end -}}
   {{- /* A plain org list of image links (one per <li>, see e.g. weekly
          posts) is styled on the site (styles.css) as a horizontal
          scroll row, which email clients can't reliably do anyway.
