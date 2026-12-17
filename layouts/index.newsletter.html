@@ -37,5 +37,9 @@
   {{- if eq $count 1 -}}{{- $subject = (index $posts 0).Title -}}{{- end -}}
   {{- $body := partial "newsletter-body.html" (dict "posts" $posts "site" .Site) -}}
 <!-- subject: {{ $subject }} -->
+{{- /* Where readers' replies go: the same address the site's reply box
+       uses. Optional - newsletter-send.py sends without it. */}}
+{{ with .Site.Params.email }}<!-- reply-to: {{ . }} -->
+{{ end -}}
 {{ $body }}
 {{- end -}}

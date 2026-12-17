@@ -162,8 +162,21 @@ def build_digest(dry_run: bool) -> dict | None:
             )
             sys.exit(1)
         digest = {"subject": match.group(1), "html": raw[match.end() :]}
+        # Optional, unlike the subject: without it, replies go to the From
+        # address, which still reaches us.
+        reply_to = re.match(r"<!-- reply-to: (.*?) -->\n?", digest["html"])
+        if reply_to and reply_to.group(1).strip():
+            digest["reply_to"] = reply_to.group(1).strip()
+            digest["html"] = digest["html"][reply_to.end() :]
+        else:
+            print(
+                "No reply-to in newsletter.html; replies will go to the From address.",
+                file=sys.stderr,
+            )
 
     print(f"Subject: {digest['subject']}")
+    if "reply_to" in digest:
+        print(f"Reply-to: {mask_email(digest['reply_to'])}")
     # Swap placeholders for Resend's actual merge tags; they can't be
     # written directly in the template - see the comments in
     # layouts/partials/newsletter-body.html for why (a hard parse error
@@ -344,6 +357,8 @@ def create_and_send_broadcast(
             "name": subject,
             "html": digest["html"],
             "text": digest["text"],
+            # Only when the digest names one (see build_digest).
+            **({"reply_to": digest["reply_to"]} if "reply_to" in digest else {}),
         },
     )
     broadcast_id = resp.json().get("id") if resp.ok else None
