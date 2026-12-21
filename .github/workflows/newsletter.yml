@@ -1,10 +1,10 @@
 ---
 name: Newsletter
 
+# Triggered by cron-job.org (Wednesday 10:10 IST), configured in
+# https://github.com/punchagan/crons: GitHub's own schedule ran hours,
+# sometimes a day, late.
 on:
-  schedule:
-    - cron: "10 10 * * 3"  # 10:10 IST on Wednesday
-      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
 permissions:
