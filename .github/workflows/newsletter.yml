@@ -10,11 +10,21 @@ on:
 permissions:
   contents: write
 
+# One send at a time. A queued run waits for the one before it to finish
+# (and push last_sent), instead of both sending.
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
 jobs:
   send:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # The branch tip, not the commit the run was triggered at: a run that
+          # waited in the queue must see the last_sent pushed by the one before.
+          ref: ${{ github.ref_name }}
 
       - name: Check out theme
         # themes/er is gitignored here (it's a separate repo, not a
