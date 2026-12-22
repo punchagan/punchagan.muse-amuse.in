@@ -55,6 +55,10 @@ if git remote | grep -qx github; then
     fi
 fi
 
+# Confirm any post that's about to be syndicated via its tags. Before the
+# commit and push below, so turning one down leaves nothing to undo.
+./scripts/check-feed-tags.sh
+
 set +e
 git diff --quiet -- content static content-org
 UNSTAGED=$?

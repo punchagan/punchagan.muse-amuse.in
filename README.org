@@ -61,6 +61,9 @@ to both:
   =GOOGLE_SHEET_ID= in the environment - via =.envrc=
   (gitignored, direnv) locally, or via the workflow's secrets in CI.
 - =scripts/deploy.sh= - see "Deploy" above.
+- =scripts/check-feed-tags.sh= - run by =deploy.sh=. Asks for confirmation
+  before a post newly enters the =emacs= (Planet Emacs) or =blag=
+  (Blaggregator) feed.
 - =scripts/test-search.sh= - see "Build" above.
 
 ** Git hooks (=.githooks/=)
