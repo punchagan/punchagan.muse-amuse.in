@@ -27,7 +27,7 @@
 - Use DRAFT keywords
 - IMPORTANT: Don't use tags!!
 - Set ~EXPORT_HUGO_SECTION~ to ~drafts~
-* Weekly #51: Leaving the hills, handmade code and offline web browsing :web:weekly:ubuntu:software_development:llm:emacs:zulip:
+* Weekly #51: Leaving the hills, handmade code and offline web browsing :web:weekly:ubuntu:software_development:llm:emacs:zulip:himalaya:
 :PROPERTIES:
 :EXPORT_FILE_NAME: weekly-51-2026
 :EXPORT_DATE: [2026-12-22 Tue 11:07]
@@ -40,7 +40,11 @@
 
 We are back in urban life after a month or so in the mountains. We said our
 goodbyes, got lots of farm grown stuff gifted by Hema Di, and finally made it
-back after almost a whole day in the car.
+back after almost a whole day in the car. We got to see some lovely [[https://en.wikipedia.org/wiki/Geminids][Geminid
+showers]] (that we couldn't capture on our phones), on Monday night. Luckily for
+us, we had a few clear sky nights and we didn't yet leave the mountains. We
+tried briefly to watch them on Tuesday night as well, but it wasn't a clear
+night like the few nights until then.
 
 But, we were treated to some warm Stollen sent by our friends from Mysuru. It
 felt more like being a part of a community in a place that we were in only for
