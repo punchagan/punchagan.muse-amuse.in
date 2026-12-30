@@ -356,8 +356,9 @@ def create_and_send_broadcast(
             # "name" is purely a dashboard label ("internal reference" per
             # Resend's docs), separate from the subject line recipients see -
             # reusing the same string just means broadcasts are easy to find
-            # in the list by the same name subscribers saw.
-            "name": subject,
+            # in the list by the same name subscribers saw. Resend caps it at
+            # 70 characters (the subject itself has no such limit).
+            "name": subject if len(subject) <= 70 else subject[:69] + "…",
             "html": digest["html"],
             "text": digest["text"],
             # Only when the digest names one (see build_digest).
